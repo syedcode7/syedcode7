@@ -1,16 +1,37 @@
-## Hi there 👋
 
-<!--
-**syedcode7/syedcode7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Syed Ahtasham 👋
 
-Here are some ideas to get you started:
+### E-Commerce Developer | Shopify | Zid | Salla | WordPress
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an E-Commerce Developer passionate about building, customizing, and managing online stores. I work with modern web technologies and e-commerce platforms to create responsive, user-friendly shopping experiences.
+
+### 💻 Technical Skills
+
+- **E-Commerce:** Shopify, Zid, Salla, WordPress
+- **Frontend:** HTML5, CSS3, JavaScript
+- **Templating:** Shopify Liquid, Jinja
+- **Development:** Theme Customization, Custom Sections, Responsive Design
+- **Store Management:** Product Uploads, Collections, Variants, SEO
+- **Tools:** Git, GitHub, VS Code, Elementor
+
+### 🚀 Projects
+
+- **VELMORA:** Zid e-commerce theme development project.
+- **Shopify Development:** Store customization and theme development.
+- **WordPress:** Website development using Elementor.
+
+### 🌱 Currently Learning
+
+- Advanced Zid Theme Development
+- Salla Theme Development
+- JavaScript and Frontend Development
+- Git and GitHub
+
+### 🤝 Connect With Me
+
+- LinkedIn: Add your LinkedIn profile URL here
+- GitHub: https://github.com/syedcode7
+
+---
+
+⭐ Thanks for visiting my profile!
